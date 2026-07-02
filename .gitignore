@@ -3,4 +3,5 @@ _site/
 .quarto/
 .DS_Store
 Thumbs.db
-.Rhistory
+.Rhistory.quarto/
+_site/
