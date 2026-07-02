@@ -1,0 +1,127 @@
+---
+title: "Lesson 5: Using Excel to Calculate Diversity"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">HS.L4U1.27</span>
+  </div>
+</div>
+```
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Learn the basics of using Excel for data analysis.
+2.  Calculate Shannon's Diversity Index using Excel.
+3.  Compare species diversity between different data sets.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">HS.L4U1.27</span> - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/monteleoni.jpeg" class="scientist-photo" alt="Claire Monteleoni">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Claire Monteleoni</p>
+    <p>A pioneer in combining climate science and machine learning.</p>
+    <p>Climate scientists collect huge amounts of data - like temperatures, sea levels, and CO2 levels - and Claire uses machine learning to help make sense of this data and find patterns.</p>
+    <p>Machine learning is when computers "learn" from data to make smart predictions or decisions.</p>
+    <p>Claire's work shows how data science can help protect the planet.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Excel or Google Sheets</div>
+  <div class="material-item">Candy diversity exercise template</div>
+  <div class="material-item">Bird species dataset from campus wildlife cameras</div>
+  <div class="material-item">Projector or screen for Excel demonstration</div>
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/1WzxD2v6urmuGyQ9ba3IBlF5iG-PisCaBE2V31OF7uys/preview" target="_blank" rel="noopener">Slideshow</a></div>
+</div>
+```
+
+**Vocabulary:** - **Species Diversity** - the variety and abundance of species in a given area. - **Shannon's Index (H')** - a mathematical formula used to measure species diversity. - **Relative Abundance** - the proportion of each species in a dataset. - **Spreadsheet** - a tool used for organizing, analyzing, and storing data.
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>How can Excel be used to organize and analyze biodiversity data?</li>
+    <li>Why is species diversity important in ecological studies?</li>
+    <li>How do we interpret Shannon's Diversity Index?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Ask students: "What do you already know about spreadsheets?" Demonstrate basic Excel functions including cells, rows, columns, and formulas. Introduce Shannon's Diversity Index.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore</span>
+    <span class="activity-time">20–30 min</span>
+  </div>
+  <p>Demonstrate by calculating the diversity of a candy pack with the class. Hand out candies with different colors to individual students or groups (e.g. Smarties, gummy bears). Have students count and categorize the candies. Students input data into the provided Excel template and calculate the diversity of their candies.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain</span>
+    <span class="activity-time">15–20 min</span>
+  </div>
+  <p>Compare results from different student groups. Discuss the importance of diversity in ecology using candy as an analogy. Transition to analyzing real-world data: bird species from wildlife cameras.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend</span>
+    <span class="activity-time">15 min</span>
+  </div>
+  <p>Distribute the bird species dataset, formatted similarly to the candy example. Students calculate Shannon's Index in Excel using the same steps.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>With their groups, students write on their exit ticket:</p>
+  <ul>
+    <li>What challenges did you face when using Excel?</li>
+    <li>What was the diversity (H) of bird species?</li>
+  </ul>
+</div>
+```

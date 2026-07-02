@@ -1,0 +1,134 @@
+---
+title: "Lesson 6: Introduction to Data Visualization with Excel"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">6.L2U1.13</span>
+  </div>
+</div>
+```
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Use Excel or Google Sheets to create bar and pie charts from bird diversity data.
+2.  Download, save, and submit visualizations.
+3.  Reflect on the purpose of visualizing biodiversity data.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">6.L2U1.13</span> - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/tabb.png" class="scientist-photo" alt="Dr. Loni Philip Tabb">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Dr. Loni Philip Tabb</p>
+    <p>Uses math and data to learn about people's health.</p>
+    <p>Looks at maps to find patterns about illness.</p>
+    <p>Helps communities find out if they have clean air and safe places to live.</p>
+    <p>Teaches students how data can help people and save lives.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Laptops with Excel or Google Sheets</div>
+  <div class="material-item">Excel dataset from Lesson 5</div>
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/1-N3tb_Bbuth20vudqBNaST8R_5vDtd1P89u4diZToTU/preview" target="_blank" rel="noopener">Slideshow</a></div>
+</div>
+```
+
+**Vocabulary:** Data visualization, Pie chart, Bar graph
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>Why do scientists create charts and graphs?</li>
+    <li>What can bar or pie charts tell us about biodiversity?</li>
+    <li>How can data visuals help us share what we've learned?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Along with the example data visualizations in the slides, ask students: "What story does this chart tell?" and "How is this easier to understand than a table or spreadsheet?"</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore</span>
+    <span class="activity-time">20–30 min</span>
+  </div>
+  <p>Demonstrate how to:</p>
+  <ul>
+    <li>Input data</li>
+    <li>Create bar and pie charts</li>
+    <li>Edit titles, labels, and colors</li>
+    <li>Export and download the chart as an image</li>
+  </ul>
+  <p>In groups or pairs, students follow along.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Students compare their charts with another group. Facilitate a class discussion: "What makes a chart easy to understand? What could we improve?"</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Students upload or email their chart images to their teacher. Discuss what submission method will work best. Discuss how these charts will be printed and used in next week's posters.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate: Think-Pair-Share</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Think: students individually consider:</p>
+  <ul>
+    <li>What did this graph help you understand about bird diversity?</li>
+    <li>Why is it important to use graphs in science?</li>
+  </ul>
+  <p>Pair: turn to a partner and share your thoughts.</p>
+  <p>Share: select 2-3 volunteers to share with the class. Prompt: "If someone had never seen this data before and did not know about our experiment, what would the graph help them understand right away?"</p>
+</div>
+```

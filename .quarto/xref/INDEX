@@ -1,0 +1,35 @@
+{
+  "index.qmd": {
+    "index.html": "ecf3f45c"
+  },
+  "lessons/lesson1.qmd": {
+    "lesson1.html": "f9206ca4"
+  },
+  "lessons/lesson2.qmd": {
+    "lesson2.html": "4e30e9c0"
+  },
+  "lessons/lesson3.qmd": {
+    "lesson3.html": "898c0936"
+  },
+  "lessons/lesson4.qmd": {
+    "lesson4.html": "8d943b77"
+  },
+  "lessons/lesson5.qmd": {
+    "lesson5.html": "546738f1"
+  },
+  "lessons/lesson6.qmd": {
+    "lesson6.html": "a0dcdb99"
+  },
+  "lessons/lesson7.qmd": {
+    "lesson7.html": "12c9462f"
+  },
+  "structure.qmd": {
+    "structure.html": "fc152043"
+  },
+  "about.qmd": {
+    "about.html": "7ceff3d2"
+  },
+  "lessons/index.qmd": {
+    "index.html": "e9520665"
+  }
+}

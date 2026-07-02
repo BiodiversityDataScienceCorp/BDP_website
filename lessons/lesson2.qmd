@@ -1,0 +1,145 @@
+---
+title: "Lesson 2: Let's Talk Birds!"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">6.L2U1.13</span>
+  </div>
+</div>
+```
+
+```{=html}
+<p class="source-credit"><span class="source-label">Adapted from</span><a href="https://www.birds.cornell.edu/k12/youth-action-for-birds-resources" target="_blank" rel="noopener">Lesson 3: Introducing Birds!</a> (Cornell Lab of Ornithology)</p>
+```
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Identify key characteristics of birds and differentiate them from other animals.
+2.  Describe one local bird's behavior, habitat, and unique traits.
+3.  Apply observational skills to recognize birds in their local environment.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">6.L2U1.13</span> - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/lanham.jpeg" class="scientist-photo" alt="Dr. J. Drew Lanham">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Dr. J. Drew Lanham</p>
+    <p>Professor, cultural ornithologist, and poet at Clemson University.</p>
+    <p>Advocates for diversity in natural resource conservation.</p>
+    <p>Researches songbird ecology and inspires appreciation for birds.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Projector or interactive whiteboard</div>
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/1UeSeb59Z0wkBBh47Ij2OScGxTcH3FzQ-LfyJdFTRKkE/preview" target="_blank" rel="noopener">Slideshow</a></div>
+  <div class="material-item">Computers or smart devices with internet access</div>
+  <div class="material-item">Paper</div>
+  <div class="material-item">Markers</div>
+  <div class="material-item"><a href="https://www.allaboutbirds.org" target="_blank" rel="noopener">All About Birds website</a></div>
+  <div class="material-item"><a href="https://www.birds.cornell.edu/k12/youth-action-for-birds-resources" target="_blank" rel="noopener">Introducing Birds videos</a></div>
+  <div class="material-item"><a href="https://tucsonbirds.org/western-screech-owl-cam/" target="_blank" rel="noopener">Tucson Audubon Society Live Cams</a></div>
+  <div class="material-item"><a href="https://tucsonbirds.org/discover-birding/" target="_blank" rel="noopener">Tucson Audubon Meet Your Birds</a></div>
+  <div class="material-item"><a href="https://feederwatch.org/common-feeder-birds/" target="_blank" rel="noopener">Resource for what birds eat</a></div>
+</div>
+```
+
+**Vocabulary:** Ornithology, Habitat, Adaptation, Biotic/Abiotic
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>What are some common characteristics of birds?</li>
+    <li>How can you tell if something is a bird vs another animal?</li>
+    <li>How do birds' behaviors and habitats help them survive?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Show a short clip of local Sonoran Desert birds using the Tucson Audubon Society live cams or videos. Ask students: "Which of these birds have you seen before?" and "What do you think these birds eat, and where do they live?" Share today's objective: learning about the birds that call the Sonoran Desert home.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore</span>
+    <span class="activity-time">10–20 min</span>
+  </div>
+  <p>Project and discuss local bird photos or videos. Groups discuss the question: "What Makes a Bird Unique in the Desert?" Encourage students to share personal stories about seeing or hearing these birds in their neighborhoods.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain: True or False Game</span>
+    <span class="activity-time">20–30 min</span>
+  </div>
+  <p>Set up signs for "True" and "False" in the classroom, or play via an online platform. Focus statements on Sonoran Desert birds. Example statements:</p>
+  <ul>
+    <li>"The Cactus Wren nests inside cacti." (True)</li>
+    <li>"The Vermilion Flycatcher eats mostly seeds." (False - flies and insects)</li>
+    <li>"Gila Woodpeckers make their nests in holes in saguaros." (True)</li>
+  </ul>
+  <p>After each statement, discuss why it's true or false and have students adjust their lists of bird characteristics.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend: Meet Your Sonoran Desert Bird</span>
+    <span class="activity-time">20–30 min</span>
+  </div>
+  <p>Assign each group one bird: Cactus Wren, Gambel's Quail, Gila Woodpecker, or Vermilion Flycatcher. Groups use online resources like Tucson Audubon or All About Birds to research habitat, behavior, and adaptations for desert survival. Groups write their bird's information on regular paper, including:</p>
+  <ul>
+    <li>Name of the bird</li>
+    <li>Habitat description</li>
+    <li>The difference between male and female birds of this species</li>
+    <li>A cool fact</li>
+    <li>A drawing or diagram of their bird</li>
+  </ul>
+  <p>Groups present their findings and imitate or describe their bird's behavior or sound.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate: Outdoor / Virtual Bird Walk</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Take students outside to spot Sonoran Desert birds or signs of their presence such as nests or sounds. Groups record what they see on regular paper, answering: "Which Sonoran Desert birds did we see or hear?", "What were they doing?", and "How are these birds adapted to desert life?" Conclude with a brief class discussion: "What surprised you about Sonoran Desert birds today?" Encourage students to notice birds in their neighborhoods and reflect on their role in the ecosystem.</p>
+</div>
+```

@@ -1,0 +1,76 @@
+---
+title: "Teaching Data Science Through Biodiversity"
+subtitle: "Curriculum Highlight"
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="home-hero">
+  <img src="images/desert.jpeg" alt="Sonoran Desert landscape" class="hero-img">
+  <div class="hero-overlay">
+    <img src="images/bdp-logo.png" alt="The Bio/Diversity Project" style="height:70px; width:auto; display:block; margin:0 auto 1rem; background:rgba(255,255,255,0.50); padding:6px 14px; border-radius:6px;">
+    <p style="text-align:center; max-width:700px; margin:0 auto;">A place-based curriculum introducing students grades 4-12 to data science and data literacy through wildlife camera monitoring, bird identification, and biodiversity analysis.</p>
+  </div>
+</div>
+```
+
+This curriculum is part of the Bio/Diversity Project's NSF-funded Data Science Outreach Program at the University of Arizona, led by PI Dr. Katy Prudic. UA undergraduate data science team Lauren Greene, Akira Jones, and Mercedes Ortiz, led by Lily McMullen, delivered these lessons across partner classrooms in Tucson in Spring 2025.
+
+```{=html}
+<div class="stat-strip">
+  <div class="stat-item">
+    <div class="stat-num">535+ birds</div>
+    <div class="stat-label">observed</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">18+ species</div>
+    <div class="stat-label">identified</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">80+ students</div>
+    <div class="stat-label">per semester</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">7 lessons</div>
+    <div class="stat-label">~50 minutes each</div>
+  </div>
+</div>
+
+<div class="lesson-card-grid">
+  <a class="lesson-card" href="lessons/lesson1.qmd">
+    <span class="card-number">Lesson 01</span>
+    <p class="card-title">Introduction to Sonoran Desert Pollinators</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson2.qmd">
+    <span class="card-number">Lesson 02</span>
+    <p class="card-title">Let's Talk Birds</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson3.qmd">
+    <span class="card-number">Lesson 03</span>
+    <p class="card-title">Introduction to Bird Identification</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson4.qmd">
+    <span class="card-number">Lesson 04</span>
+    <p class="card-title">Wildlife Cameras and Data Cleaning</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson5.qmd">
+    <span class="card-number">Lesson 05</span>
+    <p class="card-title">Calculating Diversity in Excel</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson6.qmd">
+    <span class="card-number">Lesson 06</span>
+    <p class="card-title">Data Visualization</p>
+  </a>
+  <a class="lesson-card" href="lessons/lesson7.qmd">
+    <span class="card-number">Lesson 07</span>
+    <p class="card-title">Creating Student Posters</p>
+  </a>
+</div>
+```
+
+## Program Highlights
+
+In Spring 2025, the program deployed four trail cameras at three Tucson sites. Despite construction at one school and corrupted data from another, students worked with data from the successful Watershed Management Group deployment, identifying over 535 bird observations across more than 18 species.
+
+[View the full curriculum](lessons/index.qmd) or [Learn more about the program](about.qmd)

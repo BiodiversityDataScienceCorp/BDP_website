@@ -1,0 +1,713 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+$sand:         #F5EDD6;
+$sand-dark:    #E8D9B5;
+$sand-deeper:  #C8B98A;
+$parchment:    #FAF6EE;
+$verde:        #2D5016;
+$verde-mid:    #3D6B20;
+$verde-light:  #5A8F36;
+$verde-pale:   #EAF2E0;
+$terra:        #C4622D;
+$terra-light:  #E8926A;
+$terra-pale:   #F9EAE1;
+$slate:        #1C3340;
+$slate-mid:    #0F2530;
+$slate-label:  #1E3A48;
+$slate-pale:   #D6E8EE;
+$ink:          #0A1A22;
+$body-text:    #111C24;
+$mist:         #EDF1F3;
+
+$navbar-bg:   $slate;
+$navbar-fg:   $sand;
+$navbar-hl:   $sand;
+$link-color:  $terra;
+$body-bg:     $parchment;
+$body-color:  $body-text;
+
+/*-- scss:rules --*/
+
+// base
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: $body-text;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+h1, h2, h3, h4 {
+  font-family: "DM Serif Display", Georgia, serif;
+  color: $ink;
+  line-height: 1.25;
+}
+
+h1 { font-size: 2.1rem; }
+h2 { font-size: 1.55rem; margin-top: 2.25rem; }
+h3 { font-size: 1.2rem; margin-top: 1.75rem; }
+
+p { font-size: 1rem; color: $body-text; }
+ul, ol { font-size: 1rem; color: $body-text; padding-left: 1.6rem; }
+strong { font-weight: 700; color: $ink; }
+
+.title {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 2.1rem;
+  line-height: 1.2;
+  color: $ink;
+}
+
+.subtitle {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: $slate-label;
+}
+
+a {
+  color: $terra;
+  text-decoration: none;
+  border-bottom: 1px solid rgba($terra, 0.3);
+  transition: border-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    color: darken($terra, 12%);
+    border-bottom-color: $terra;
+    text-decoration: none;
+  }
+}
+
+// page title spacing
+
+.quarto-title-block .title {
+  margin-top: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+#title-block-header {
+  margin-bottom: 1rem;
+}
+
+// navbar
+
+.navbar {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1rem;
+  border-bottom: 2px solid $verde;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-brand,
+.navbar-title {
+  color: $sand !important;
+  border-bottom: none !important;
+}
+
+.navbar-nav .nav-link {
+  color: $sand !important;
+  border-bottom: none !important;
+}
+
+// sidebar
+
+.sidebar {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: 0.93rem;
+  border-right: 1px solid $sand-dark;
+  background: $parchment !important;
+}
+
+.sidebar .sidebar-item,
+.sidebar .sidebar-item-container {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+.sidebar-item-container .active {
+  color: $terra;
+  font-weight: 700;
+  background: $terra-pale;
+  border-radius: 5px;
+}
+
+.sidebar nav.sidebar-nav { padding-top: 0; }
+
+.sidebar-item .sidebar-item-text {
+  padding-top: 0.6em;
+  padding-bottom: 0.6em;
+  color: $ink;
+}
+
+.sidebar .nav-link { color: $ink; }
+
+.sidebar-title {
+  display: none;
+}
+
+.sidebar-header {
+  padding-top: 1rem !important;
+  margin-top: 0 !important;
+  padding-bottom: 0.5rem !important;
+}
+
+.sidebar-logo {
+  width: 75%;
+  display: block !important;
+  margin: 0 auto 0;
+  border-radius: 50%;
+}
+
+.sidebar-menu-container {
+  padding-bottom: 1rem;
+}
+
+.navbar-brand img,
+.navbar-logo {
+  display: none !important;
+}
+
+// content and sidebar padding to clear fixed navbar
+
+#quarto-content {
+  padding-right: 2.5rem;
+  padding-top: 60px;
+}
+
+#quarto-sidebar {
+  top: 60px !important;
+}
+
+// home page hero
+
+.home-hero {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  height: 340px;
+
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.15) saturate(1.1);
+  }
+
+  .hero-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to top, rgba(15,31,40,0.75) 0%, rgba(15,31,40,0.35) 100%);
+    padding: 2rem 2.5rem;
+
+    p {
+      font-size: 1.1rem;
+      color: $sand;
+      max-width: 640px;
+      line-height: 1.7;
+      margin: 0;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .home-hero {
+    height: 240px;
+    .hero-overlay { padding: 1.5rem 1.25rem 1.25rem; }
+    .hero-overlay p { font-size: 0.92rem; }
+  }
+}
+
+// stat strip
+
+.stat-strip {
+  display: flex;
+  gap: 2rem;
+  margin: 1.5rem 0 2.25rem;
+  flex-wrap: wrap;
+
+  .stat-num {
+    font-family: "DM Serif Display", serif;
+    font-size: 2.3rem;
+    color: $verde;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 1rem;
+    color: $slate-mid;
+    margin-top: 0.2rem;
+    font-weight: 500;
+  }
+}
+
+// lesson cards
+
+.lesson-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin: 1.75rem 0;
+}
+
+.lesson-card {
+  background: white;
+  border: 1px solid $sand-dark;
+  border-bottom: none !important;
+  border-radius: 10px;
+  padding: 1.3rem 1.5rem;
+  text-decoration: none !important;
+  display: block;
+  color: $body-text;
+  transition: transform 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(28, 51, 64, 0.12);
+    text-decoration: none !important;
+  }
+
+  .card-desc {
+    font-size: 0.94rem;
+    color: $slate-mid;
+    line-height: 1.65;
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .card-time {
+    margin-top: 0.7rem;
+    font-family: "Space Mono", monospace;
+    font-size: 0.75rem;
+    color: $verde-mid;
+    letter-spacing: 0.06em;
+  }
+}
+
+.card-number {
+  font-family: "Space Mono", monospace;
+  font-size: 0.82rem;
+  letter-spacing: 0.10em;
+  color: $verde-mid;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.card-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.15rem;
+  color: $ink;
+  margin: 0 0 0.45rem;
+  line-height: 1.3;
+}
+
+// lesson pages
+
+.quarto-title-block {
+  border-bottom: 3px solid $verde;
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.lesson-meta {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin: 0 0 2rem;
+
+  .meta-card {
+    background: $mist;
+    border: 1px solid $sand-deeper;
+    border-radius: 8px;
+    padding: 0.65rem 1.1rem;
+    min-width: 120px;
+    flex: 1 1 120px;
+  }
+
+  .meta-label {
+    font-family: "Space Mono", monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $slate-label;
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  .meta-value {
+    font-weight: 700;
+    font-size: 1rem;
+    color: $ink;
+  }
+}
+
+.standards-box {
+  background: $slate-pale;
+  border: 1px solid rgba($slate-label, 0.4);
+  border-left: 4px solid $slate-label;
+  border-radius: 0 8px 8px 0;
+  padding: 0.9rem 1.25rem;
+  margin: 1.1rem 0;
+  font-size: 1rem;
+  color: $body-text;
+
+  .standard-code {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 0.82rem;
+    color: $slate-mid;
+    letter-spacing: 0.05em;
+  }
+}
+
+.source-credit {
+  font-size: 0.85rem;
+  color: $slate-mid;
+  margin: 0 0 1.75rem;
+  line-height: 1.6;
+
+  .source-label {
+    font-family: "Space Mono", monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $verde-mid;
+    margin-right: 0.5rem;
+  }
+
+  a {
+    border-bottom-color: rgba($terra, 0.3);
+  }
+}
+
+.scientist-callout {
+  background: $sand;
+  border: 1px solid $sand-deeper;
+  border-left: 4px solid $verde;
+  border-radius: 0 8px 8px 0;
+  padding: 1.1rem 1.4rem;
+  margin: 1.6rem 0;
+  display: flex;
+  gap: 1.3rem;
+  align-items: flex-start;
+
+  .scientist-photo {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: $sand-dark;
+    border: 2px solid $verde-light;
+  }
+
+  > div {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .scientist-label {
+    font-family: "Space Mono", monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $verde-mid;
+    margin-bottom: 0.25rem;
+    display: block;
+  }
+
+  .scientist-name {
+    font-family: "DM Serif Display", serif;
+    font-size: 1.12rem;
+    color: $ink;
+    margin: 0 0 0.35rem;
+  }
+
+  p {
+    font-size: 0.97rem;
+    color: $body-text;
+    line-height: 1.75;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .scientist-callout {
+    flex-direction: column;
+    .scientist-photo { width: 56px; height: 56px; }
+  }
+}
+
+.guiding-questions {
+  background: $terra-pale;
+  border-left: 4px solid $terra-light;
+  border-radius: 0 8px 8px 0;
+  padding: 0.9rem 1.25rem;
+  margin: 1.1rem 0;
+
+  ul { list-style: none; padding: 0; margin: 0; }
+
+  li {
+    font-size: 1rem;
+    font-style: italic;
+    color: $body-text;
+    margin-bottom: 0.35rem;
+    padding-left: 1.1rem;
+    position: relative;
+
+    &::before {
+      content: "?";
+      position: absolute;
+      left: 0;
+      font-style: normal;
+      color: $terra;
+      font-family: "Space Mono", monospace;
+      font-size: 0.75rem;
+      top: 0.18rem;
+      font-weight: 700;
+    }
+  }
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+  margin: 0.85rem 0;
+
+  .material-item {
+    background: $parchment;
+    border: 1px solid $sand-dark;
+    border-radius: 6px;
+    padding: 0.48rem 0.85rem;
+    font-size: 0.96rem;
+    color: $body-text;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    &::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: $verde-light;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.activity-block {
+  background: white;
+  border: 1px solid $sand-dark;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+
+  .activity-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 1px solid $sand-dark;
+    padding-bottom: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .activity-title {
+    font-family: "DM Serif Display", serif;
+    font-size: 1.1rem;
+    color: $ink;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .activity-time {
+    font-family: "Space Mono", monospace;
+    font-size: 0.7rem;
+    color: $verde;
+    background: $verde-pale;
+    padding: 3px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+  }
+
+  p, li { font-size: 1rem; color: $body-text; line-height: 1.8; }
+  ol, ul { padding-left: 1.6rem; margin-top: 0.5rem; }
+  li { margin-bottom: 0.35rem; }
+}
+
+.activity-block.bonus {
+  border-left: 4px solid $terra;
+  background: $terra-pale;
+
+  .activity-time { color: $terra; background: rgba($terra, 0.12); }
+  .activity-title { color: $terra; }
+}
+
+// figure captions
+
+.quarto-figure figcaption,
+figure figcaption {
+  font-size: 0.82rem;
+  color: $slate-label;
+  font-style: italic;
+  text-align: center;
+  margin-top: 0.4rem;
+}
+
+// pdf button
+
+.pdf-lesson-btn {
+  display: none;
+  align-items: center;
+  gap: 0.45rem;
+  position: fixed;
+  top: calc(60px + 28px);
+  right: 1.5rem;
+  z-index: 190;
+  background: $terra;
+  color: white !important;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border-bottom: none !important;
+  cursor: pointer;
+  text-decoration: none !important;
+  box-shadow: 0 2px 10px rgba($terra, 0.35);
+  transition: background 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    background: darken($terra, 10%);
+    box-shadow: 0 4px 16px rgba($terra, 0.45);
+    color: white !important;
+    text-decoration: none !important;
+  }
+
+  svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+  .pdf-tooltip {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background: $ink;
+    color: $sand;
+    font-size: 0.76rem;
+    font-weight: 500;
+    padding: 0.35rem 0.65rem;
+    border-radius: 5px;
+    white-space: nowrap;
+    pointer-events: none;
+
+    &::before {
+      content: "";
+      position: absolute;
+      bottom: 100%;
+      right: 14px;
+      border: 5px solid transparent;
+      border-bottom-color: $ink;
+    }
+  }
+
+  &:hover .pdf-tooltip { display: block; }
+}
+
+body.is-lesson-page .pdf-lesson-btn { display: flex; }
+
+// callouts
+
+.callout {
+  border-radius: 6px;
+  border-left-width: 4px;
+  font-size: 1rem;
+}
+
+.callout-tip     { border-left-color: $verde-light; background: $verde-pale; }
+.callout-note    { border-left-color: $slate-label; background: $slate-pale; }
+.callout-warning { border-left-color: $terra;       background: $terra-pale; }
+
+// footer
+
+.nav-footer {
+  border-top: 2px solid $verde;
+  background: $slate;
+  font-size: 0.9rem;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-footer,
+.nav-footer .nav-footer-left,
+.nav-footer .nav-footer-right,
+.nav-footer p,
+.nav-footer span,
+.nav-footer div {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 0.9rem !important;
+  color: #F5EDD6 !important;
+}
+
+.nav-footer a {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 0.9rem !important;
+  color: #F5EDD6 !important;
+  border-bottom: none !important;
+  &:hover { color: white !important; }
+}
+
+// print
+
+@media print {
+  .navbar, .sidebar, .nav-footer, .pdf-lesson-btn { display: none !important; }
+  .page-content { padding: 0 !important; }
+  body { font-size: 14px; }
+}
+
+// responsive
+
+@media (max-width: 991px) {
+  .lesson-card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; }
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.3rem; }
+  .stat-strip { gap: 1.25rem; }
+  .stat-strip .stat-num { font-size: 1.8rem; }
+  .lesson-card-grid { grid-template-columns: 1fr; }
+  .materials-grid { grid-template-columns: 1fr; }
+  .activity-block { padding: 1rem 1.1rem; }
+  .lesson-meta .meta-card { min-width: 100px; }
+  .pdf-lesson-btn {
+    font-size: 0.78rem;
+    padding: 0.4rem 0.75rem;
+    right: 0.75rem;
+  }
+}

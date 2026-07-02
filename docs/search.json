@@ -1,0 +1,354 @@
+[
+  {
+    "objectID": "lessons/lesson7.html",
+    "href": "lessons/lesson7.html",
+    "title": "Lesson 7: Creating Student Posters",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    HS.L4U1.27",
+    "crumbs": [
+      "WISE",
+      "Lesson 7"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson7.html#learning-objectives",
+    "href": "lessons/lesson7.html#learning-objectives",
+    "title": "Lesson 7: Creating Student Posters",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nSynthesize data and observations into a research poster.\nDesign visual and written content to communicate their findings.\nPrepare and finalize posters for sharing or presentation.\n\n\n  HS.L4U1.27 - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.\n\n\n  \n  \n    Scientist of the Week\n    Dr. Michael Kotutwa Johnson\n    Tribe: Hopi. Works at the University of Arizona.\n    Hopi farmer and scientist.\n    Studies how people can grow food in dry places, like the desert.\n    Uses traditional Hopi farming methods that don't need much water.\n    Teaches how Native knowledge protects the land.\n  \n\n\n  Printed student bar and pie charts from Lesson 6\n  Printed bird pictures\n  Poster paper\n  Markers, glue sticks, scissors, colored paper, and other poster-making supplies\n  Poster Checklist handout\n\nVocabulary: Scientific poster, Claim-Evidence-Reasoning, Scientific observation\n\n  \n    What are the most important things you learned from our experiment?\n    How can we use pictures and words to tell a clear story?\n    What could you tell your friends and family about birds and biodiversity?",
+    "crumbs": [
+      "WISE",
+      "Lesson 7"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson7.html#activities",
+    "href": "lessons/lesson7.html#activities",
+    "title": "Lesson 7: Creating Student Posters",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Introduction\n    5–10 min\n  \n  Explain that students will be making posters to communicate what they've learned from the experiment. Show a sample student research poster. Hand out the Poster Checklist to each group.\n\n\n  \n    Activity 2 - Poster Creation\n    35–45 min\n  \n  In teams, students will build their posters using the following components:\n  \n    Title - create a clear, creative title.\n    Graph - tape or paste the graph made in Lesson 6.\n    Claim-Evidence-Reasoning (CER) Statement\n      \n        Claim: What trend or pattern does your graph show?\n        Evidence: Reference your graph and data.\n        Reasoning: Explain why this is important - what it tells us about birds and biodiversity.\n      \n    \n    Supporting Details\n      \n        Include facts or findings from your work.\n        Add a drawing or printed photo of one of the birds you studied.\n        Use color, diagrams, and creativity to make the poster visually engaging.",
+    "crumbs": [
+      "WISE",
+      "Lesson 7"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson5.html",
+    "href": "lessons/lesson5.html",
+    "title": "Lesson 5: Using Excel to Calculate Diversity",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    HS.L4U1.27",
+    "crumbs": [
+      "WISE",
+      "Lesson 5"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson5.html#learning-objectives",
+    "href": "lessons/lesson5.html#learning-objectives",
+    "title": "Lesson 5: Using Excel to Calculate Diversity",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nLearn the basics of using Excel for data analysis.\nCalculate Shannon’s Diversity Index using Excel.\nCompare species diversity between different data sets.\n\n\n  HS.L4U1.27 - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.\n\n\n  \n  \n    Scientist of the Week\n    Claire Monteleoni\n    A pioneer in combining climate science and machine learning.\n    Climate scientists collect huge amounts of data - like temperatures, sea levels, and CO2 levels - and Claire uses machine learning to help make sense of this data and find patterns.\n    Machine learning is when computers \"learn\" from data to make smart predictions or decisions.\n    Claire's work shows how data science can help protect the planet.\n  \n\n\n  Excel or Google Sheets\n  Candy diversity exercise template\n  Bird species dataset from campus wildlife cameras\n  Projector or screen for Excel demonstration\n  Slideshow\n\nVocabulary: - Species Diversity - the variety and abundance of species in a given area. - Shannon’s Index (H’) - a mathematical formula used to measure species diversity. - Relative Abundance - the proportion of each species in a dataset. - Spreadsheet - a tool used for organizing, analyzing, and storing data.\n\n  \n    How can Excel be used to organize and analyze biodiversity data?\n    Why is species diversity important in ecological studies?\n    How do we interpret Shannon's Diversity Index?",
+    "crumbs": [
+      "WISE",
+      "Lesson 5"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson5.html#activities",
+    "href": "lessons/lesson5.html#activities",
+    "title": "Lesson 5: Using Excel to Calculate Diversity",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10–15 min\n  \n  Ask students: \"What do you already know about spreadsheets?\" Demonstrate basic Excel functions including cells, rows, columns, and formulas. Introduce Shannon's Diversity Index.\n\n\n  \n    Activity 2 - Explore\n    20–30 min\n  \n  Demonstrate by calculating the diversity of a candy pack with the class. Hand out candies with different colors to individual students or groups (e.g. Smarties, gummy bears). Have students count and categorize the candies. Students input data into the provided Excel template and calculate the diversity of their candies.\n\n\n  \n    Activity 3 - Explain\n    15–20 min\n  \n  Compare results from different student groups. Discuss the importance of diversity in ecology using candy as an analogy. Transition to analyzing real-world data: bird species from wildlife cameras.\n\n\n  \n    Activity 4 - Extend\n    15 min\n  \n  Distribute the bird species dataset, formatted similarly to the candy example. Students calculate Shannon's Index in Excel using the same steps.\n\n\n  \n    Activity 5 - Evaluate\n    5–10 min\n  \n  With their groups, students write on their exit ticket:\n  \n    What challenges did you face when using Excel?\n    What was the diversity (H) of bird species?",
+    "crumbs": [
+      "WISE",
+      "Lesson 5"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson3.html",
+    "href": "lessons/lesson3.html",
+    "title": "Lesson 3: Introduction to Bird Identification",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    HS.L4U1.27\nAdapted fromLesson 4: Introduction to Bird ID (Cornell Lab of Ornithology)",
+    "crumbs": [
+      "WISE",
+      "Lesson 3"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson3.html#learning-objectives",
+    "href": "lessons/lesson3.html#learning-objectives",
+    "title": "Lesson 3: Introduction to Bird Identification",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nDescribe three key clues to identify birds: size, shape, and plumage patterns.\nIdentify and compare at least two bird species using observation skills and bird identification tools.\nDemonstrate how to use bird ID tools like the Merlin Bird ID app or field guides.\n\n\n  HS.L4U1.27 - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.\n\n\n  \n  \n    Scientist of the Week\n    Dr. Sabrina McNew\n    Assistant Professor at the University of Arizona's Department of Ecology and Evolutionary Biology.\n    Researches how environmental factors shape animal behavior and physiology, focusing on birds and their adaptation to environmental stress.\n    Combines fieldwork and laboratory techniques to uncover mechanisms driving ecological and evolutionary processes.\n  \n\n\n  Model of birds/nests (optional)\n  Projector or computer with internet access\n  Slideshow\n  Printed or digital bird images\n  Tucson Bird Cards\n  Paper and colored pencils or markers\n  Video option (Gila Woodpecker and Cactus Wren)\n\nVocabulary: Plumage, Field marks\n\n  \n    What makes a bird unique compared to other animals?\n    How can we use size, shape, and plumage to identify birds?\n    How do tools like bird guides or apps help scientists study birds?",
+    "crumbs": [
+      "WISE",
+      "Lesson 3"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson3.html#activities",
+    "href": "lessons/lesson3.html#activities",
+    "title": "Lesson 3: Introduction to Bird Identification",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10–15 min\n  \n  Begin by showing photos or videos of common Tucson birds. Ask students: \"Which of these birds have you seen before?\" and \"What features do you notice about these birds?\" Share today's goal: \"We are learning how to identify birds using size, shape, and plumage!\"\n\n\n  \n    Activity 2 - Explore: Compare Tucson Birds\n    20–30 min\n  \n  Begin with a brief explanation of size, shape, and plumage, and what these things tell us about a bird. Demonstrate how to identify a bird using AllAboutBirds.org with the class. Divide students into small groups or pairs and give each group an image of a local bird species. Groups identify the following clues:\n  \n    Size: Is the bird small, medium, or large?\n    Shape: What is the body shape, tail length, and beak type?\n    Plumage: What colors or patterns do you see?\n  \n  Groups create a sketch of their bird, labeling size, shape, and plumage. Students then use AllAboutBirds.org to try to identify their bird's shape. For an extra challenge, have them try to identify the species.\n\n\n  \n    Activity 3 - Explain\n    15–20 min\n  \n  Groups present their bird sketches to the class, explaining key features (size, shape, and plumage) and whether they were able to identify their bird. Optionally, demonstrate how to use the Merlin Bird ID app to identify birds based on clues like size, color, and habitat, and walk students through an example.\n\n\n  \n    Activity 4 - Extend: Outdoor / Virtual Bird Walk\n    15 min\n  \n  Take students outside or near a window to observe birds in the area. If this is not an option, use videos and let students watch as many times as they need. Students record one bird they see, noting its size, shape, and plumage, and a sketch if desired. If few birds are found outside, discuss possible reasons why:\n  \n    What time of day are birds most active?\n    Do birds avoid certain places?\n    Do birds have what they would need to survive here?\n  \n\n\n  \n    Activity 5 - Evaluate\n    5–10 min\n  \n  Students share their bird observations or sketches with the class. Ask: did other students who chose the same bird notice the same things? Encourage students to practice identifying birds at home or in their neighborhoods using the Merlin Bird ID app or other field guides.",
+    "crumbs": [
+      "WISE",
+      "Lesson 3"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson1.html",
+    "href": "lessons/lesson1.html",
+    "title": "Lesson 1: Introduction to Sonoran Desert Pollinators",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    HS.L4U1.27\nAdapted fromFlowers Seeking Pollinators (California Academy of Sciences), Pollination Investigation Field Journal (Smithsonian Gardens), and Design a Flower (Howtosmile)",
+    "crumbs": [
+      "WISE",
+      "Lesson 1"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson1.html#learning-objectives",
+    "href": "lessons/lesson1.html#learning-objectives",
+    "title": "Lesson 1: Introduction to Sonoran Desert Pollinators",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nIdentify three Sonoran Desert pollinators and describe the specific flower traits that attract each one.\nAnalyze pollinator observation data to determine which flowers are most visited by their assigned pollinator and explain why.\nConstruct a scientific explanation using evidence to describe how pollinators contribute to the survival of Sonoran Desert plants.\n\n\n  HS.L4U1.27 - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.\n\n\n  \n  \n    Scientist of the Week\n    Gillian Bowser\n    Focuses on pollinators like bees and butterflies.\n    Travels globally to connect people and nature.\n    Promotes diversity in science.\n    Combines science with policy to protect species.\n    Inspires everyone to care for the environment.\n  \n\n\n  Google Slides slideshow\n  Sonoran desert-adapted data sheet (one per team of 2-4)\n  Printed pollinator profile cards (one per team of 2-4)\n  Printed constructing explanations worksheet (one per team of 2-4)\n  Paper and markers or colored pencils (one set per team of 2-4)\n\nVocabulary: Biodiversity, Data science, Pollinators, Pollination\n\n  \n    What traits do you think your pollinator looks for in a flower?\n    How does your pollinator help the plant survive?\n    Why are pollinators important in the Sonoran Desert?",
+    "crumbs": [
+      "WISE",
+      "Lesson 1"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson1.html#activities",
+    "href": "lessons/lesson1.html#activities",
+    "title": "Lesson 1: Introduction to Sonoran Desert Pollinators",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10–20 min\n  \n  Show the list and/or photos of Sonoran Desert pollinators from the slideshow. Ask students: \"What pollinators have you seen before?\" and \"What do you think they do for plants?\" Facilitate a brief discussion and introduce the day's objectives.\n\n\n  \n    Activity 2 - Explore\n    15–30 min\n  \n  Teams work through the Pollinator Profiles worksheet to learn about specific pollinators. Discuss flower traits and their role in attracting pollinators using the Flowers Seeking Pollinators Data Sheet. Teams then predict which flowers attract which pollinators.\n\n\n  \n    Activity 3 - Explain\n    10–20 min\n  \n  Teams use the Constructing Explanations worksheet to identify three flower traits and provide evidence supporting their pollinator's preferences. Lead a class discussion to clarify why specific traits matter for certain pollinators.\n\n\n  \n    Activity 4 - Extend\n    15–30 min\n  \n  Present pollinator information from the slideshow. Each team chooses a pollinator (internet searches are fine) and designs a flower or plant that would attract it using paper and markers or colored pencils. The design must include at least three traits - such as color, shape, or scent - that match their pollinator's preferences. Teams write one sentence explaining why their flower would attract their pollinator based on the traits they included.\n\n\n  \n    Activity 5 - Evaluate\n    5–10 min\n  \n  Teams present their flower designs to the class. Facilitate a discussion comparing different pollinators and flowers. Close with a reflection question: \"What surprised you most about pollinators today?\"",
+    "crumbs": [
+      "WISE",
+      "Lesson 1"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Teaching Data Science Through Biodiversity",
+    "section": "",
+    "text": "A place-based curriculum introducing students grades 4-12 to data science and data literacy through wildlife camera monitoring, bird identification, and biodiversity analysis.\nThis curriculum is part of the Bio/Diversity Project’s NSF-funded Data Science Outreach Program at the University of Arizona, led by PI Dr. Katy Prudic. UA undergraduate data science team Lauren Greene, Akira Jones, and Mercedes Ortiz, led by Lily McMullen, delivered these lessons across partner classrooms in Tucson in Spring 2025.",
+    "crumbs": [
+      "WISE",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#program-highlights",
+    "href": "index.html#program-highlights",
+    "title": "Teaching Data Science Through Biodiversity",
+    "section": "Program Highlights",
+    "text": "Program Highlights\nIn Spring 2025, the program deployed four trail cameras at three Tucson sites. Despite construction at one school and corrupted data from another, students worked with data from the successful Watershed Management Group deployment, identifying over 535 bird observations across more than 18 species.\nView the full curriculum or Learn more about the program",
+    "crumbs": [
+      "WISE",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the Program",
+    "section": "",
+    "text": "The Bio/Diversity Project is housed within the Women in Science and Engineering Program (WISE) at the University of Arizona. Its mission is to connect K-12 students in the Tucson community with science education focused on the biodiversity of the Sonoran Desert. The program trains UA undergraduates as science educators and places them in partner classrooms throughout the year. Interns gain teaching experience while students get access to science mentorship and curriculum.\n\n\n\n\n\n\nInterns Lily McMullen and Grace Magrisso teaching about butterfly life cycles.\n\n\nThe data science track launched in August 2023. It is supported by a 2-year NSF-funded collaborative research grant: “Building Capacity in Data Science through Biodiversity, Conservation, and General Education.” led by PI Dr. Katy Prudic and coordinated by Dr. Ellen Bledsoe and Elena Greenberg. The grant funds training and mentorship for outreach interns and pairs them with local teachers to facilitate data science curriculum through the lens of biodiversity conservation.\nEcological topics across semesters have included Sonoran Desert food webs and energy transfer, desert adaptations, insects, agricultural biodiversity, invasive species, conservation, bird species identification, and calculating biodiversity. Alongside the science content, students build data literacy, data visualization and interpretation, problem solving, and computer skills through hands-on activities. The program also gives K-12 students direct access to college students who act as their science mentors.\n\n\n\n\n\nUA interns Lily McMullen and Grace Magrisso lesson planning with partner teachers Gabriella Contreras and Andrea Espinoza in Tucson.\n\n\nThe goal is to give students an entry point into applied data science. Students collect and analyze biodiversity data, learning skills like data cleaning, species identification, manipulating spreadsheets, and scientific communication to investigate a research question.\nAdditionally, UA undergraduate interns participate in a weekly training seminar alongside their classroom teaching covering lesson planning, culturally responsive pedagogy, classroom management, conservation, Sonoran Desert ecology, and data science methods, with guest speakers from across the university and the Tucson scientific community.",
+    "crumbs": [
+      "WISE",
+      "About the Program"
+    ]
+  },
+  {
+    "objectID": "about.html#the-biodiversity-project",
+    "href": "about.html#the-biodiversity-project",
+    "title": "About the Program",
+    "section": "",
+    "text": "The Bio/Diversity Project is housed within the Women in Science and Engineering Program (WISE) at the University of Arizona. Its mission is to connect K-12 students in the Tucson community with science education focused on the biodiversity of the Sonoran Desert. The program trains UA undergraduates as science educators and places them in partner classrooms throughout the year. Interns gain teaching experience while students get access to science mentorship and curriculum.\n\n\n\n\n\n\nInterns Lily McMullen and Grace Magrisso teaching about butterfly life cycles.\n\n\nThe data science track launched in August 2023. It is supported by a 2-year NSF-funded collaborative research grant: “Building Capacity in Data Science through Biodiversity, Conservation, and General Education.” led by PI Dr. Katy Prudic and coordinated by Dr. Ellen Bledsoe and Elena Greenberg. The grant funds training and mentorship for outreach interns and pairs them with local teachers to facilitate data science curriculum through the lens of biodiversity conservation.\nEcological topics across semesters have included Sonoran Desert food webs and energy transfer, desert adaptations, insects, agricultural biodiversity, invasive species, conservation, bird species identification, and calculating biodiversity. Alongside the science content, students build data literacy, data visualization and interpretation, problem solving, and computer skills through hands-on activities. The program also gives K-12 students direct access to college students who act as their science mentors.\n\n\n\n\n\nUA interns Lily McMullen and Grace Magrisso lesson planning with partner teachers Gabriella Contreras and Andrea Espinoza in Tucson.\n\n\nThe goal is to give students an entry point into applied data science. Students collect and analyze biodiversity data, learning skills like data cleaning, species identification, manipulating spreadsheets, and scientific communication to investigate a research question.\nAdditionally, UA undergraduate interns participate in a weekly training seminar alongside their classroom teaching covering lesson planning, culturally responsive pedagogy, classroom management, conservation, Sonoran Desert ecology, and data science methods, with guest speakers from across the university and the Tucson scientific community.",
+    "crumbs": [
+      "WISE",
+      "About the Program"
+    ]
+  },
+  {
+    "objectID": "about.html#spring-2025-wildlife-cameras-in-the-classroom",
+    "href": "about.html#spring-2025-wildlife-cameras-in-the-classroom",
+    "title": "About the Program",
+    "section": "Spring 2025: Wildlife Cameras in the Classroom",
+    "text": "Spring 2025: Wildlife Cameras in the Classroom\nIn Spring 2025, the program deployed four Bushnell trail cameras at three Tucson sites near hummingbird feeders to capture bird activity: Watershed Management Group, Catalina High School, and Douglas Elementary School. Cameras were installed in early February 2025 and collected images over two weeks.\n\n\n\n\nUA interns Lily McMullen, Grace Magrisso, and Audrey Manning posing with a newly installed wildlife camera.\n\n\nReal field science came with challenges. In Spring 2025, construction at Catalina High School kept birds away almost entirely from the cameras there, and an issue at Douglas Elementary made another camera’s footage unusable.\nHowever, the successful camera at Watershed Management Group captured 535 bird observations across more than 18 species!\nWe used the failed sites as teaching moments. Location and disturbance matter in wildlife monitoring, null results carry meaning, and good science requires adaptability.\nStudents worked with real data to practice species identification, data cleaning and organization in Excel, Shannon’s Diversity Index, data visualization, and scientific communication. The hardest part of replicating this project is sourcing wildlife cameras. Once you have them, lessons 4 through 7 walk through exactly how we did it, from setting up Zooniverse and cleaning camera data to calculating diversity and building a research poster.\n\n\n  \n    \n    Interns Lily McMullen, Grace Magrisso, and Catherine Broski setting up cameras.\n  \n  \n    \n    Interns Lily McMullen, Grace Magrisso, and Catherine Broski setting up cameras.\n  \n  \n    \n    Gila woodpecker at Watershed Management Group.",
+    "crumbs": [
+      "WISE",
+      "About the Program"
+    ]
+  },
+  {
+    "objectID": "about.html#using-this-curriculum",
+    "href": "about.html#using-this-curriculum",
+    "title": "About the Program",
+    "section": "Using This Curriculum",
+    "text": "Using This Curriculum\nThese lessons are designed to be replicable. Lesson 4 includes a guide to setting up your own Zooniverse project with locally collected camera data, so you can run the full curriculum with images from your own field site. All materials are freely available on this site.\nThis curriculum was developed by Lily McMullen with support from Dr. Katy Prudic, Dr. Ellen Bledsoe, Elena Greenberg, and the UA intern cohort who delivered the lessons. Partner teachers at Tucson-area schools made this work possible.",
+    "crumbs": [
+      "WISE",
+      "About the Program"
+    ]
+  },
+  {
+    "objectID": "about.html#thank-you-to-our-generous-donors-and-supporters",
+    "href": "about.html#thank-you-to-our-generous-donors-and-supporters",
+    "title": "About the Program",
+    "section": "Thank you to our generous donors and supporters!",
+    "text": "Thank you to our generous donors and supporters!",
+    "crumbs": [
+      "WISE",
+      "About the Program"
+    ]
+  },
+  {
+    "objectID": "lessons/index.html",
+    "href": "lessons/index.html",
+    "title": "Curriculum Overview",
+    "section": "",
+    "text": "This seven-lesson curriculum introduces students in grades 4-12 to ecological data science through Sonoran Desert biodiversity.\nThe first three lessons build background knowledge about local species, habitats, and pollinators.\nLessons 4 through 7 apply data science skills to real wildlife camera data: students clean and classify images, calculate a diversity index, build visualizations, and present findings on a research poster.\nWe designed this curriculum to address a gap in data literacy education in public schools. By applying data skills to local biodiversity, students engage with something real and relevant to their own environment, while also learning about pressing issues like biodiversity loss and what drives it. Each lesson features a Scientist of the Week profile highlighting researchers whose careers and identities go against the stereotypical image of a scientist.\nThis site highlights the Spring 2025 semester.",
+    "crumbs": [
+      "WISE",
+      "Curriculum Overview"
+    ]
+  },
+  {
+    "objectID": "lessons/index.html#learning-goals",
+    "href": "lessons/index.html#learning-goals",
+    "title": "Curriculum Overview",
+    "section": "Learning Goals",
+    "text": "Learning Goals\nBy the end of this curriculum, students will be able to:\n\nIdentify and describe Sonoran Desert species and their ecological relationships.\nClean and classify field data using Zooniverse.\nCalculate Shannon’s Diversity Index using Excel or Google Sheets.\nCreate data visualizations to communicate biodiversity findings.\nPresent scientific findings using a Claim-Evidence-Reasoning framework.",
+    "crumbs": [
+      "WISE",
+      "Curriculum Overview"
+    ]
+  },
+  {
+    "objectID": "lessons/index.html#lessons",
+    "href": "lessons/index.html#lessons",
+    "title": "Curriculum Overview",
+    "section": "Lessons",
+    "text": "Lessons\n\n  \n    Lesson 01\n    Introduction to Sonoran Desert Pollinators\n    Students investigate flower-pollinator relationships, analyze observation data, and build evidence-based scientific explanations about why pollinators prefer certain flowers.\n    50 min\n  \n  \n    Lesson 02\n    Let's Talk Birds\n    Students explore bird diversity in the Sonoran Desert, connecting behavior, habitat, and adaptations to survival. Includes a bird walk (outdoor or virtual).\n    50 min\n  \n  \n    Lesson 03\n    Introduction to Bird Identification\n    Students learn to identify birds using size, shape, and plumage and practice with the Merlin app and AllAboutBirds.org.\n    50 min\n  \n  \n    Lesson 04\n    Wildlife Cameras and Data Cleaning\n    Students sort and classify real trail camera images from a Tucson field site using Zooniverse. Introduces citizen science and the data cleaning process.\n    50 min\n  \n  \n    Lesson 05\n    Calculating Diversity in Excel\n    Students use Excel to calculate Shannon's Diversity Index, first with a candy analogy and then with real bird observation data.\n    50 min\n  \n  \n    Lesson 06\n    Data Visualization\n    Students create bar and pie charts from their biodiversity data in Excel and learn to interpret what the graphs show.\n    50 min\n  \n  \n    Lesson 07\n    Creating Student Posters\n    Students synthesize their data, visualizations, and analysis into a research poster using the Claim-Evidence-Reasoning framework.\n    50 min",
+    "crumbs": [
+      "WISE",
+      "Curriculum Overview"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson2.html",
+    "href": "lessons/lesson2.html",
+    "title": "Lesson 2: Let’s Talk Birds!",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    6.L2U1.13\nAdapted fromLesson 3: Introducing Birds! (Cornell Lab of Ornithology)",
+    "crumbs": [
+      "WISE",
+      "Lesson 2"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson2.html#learning-objectives",
+    "href": "lessons/lesson2.html#learning-objectives",
+    "title": "Lesson 2: Let’s Talk Birds!",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nIdentify key characteristics of birds and differentiate them from other animals.\nDescribe one local bird’s behavior, habitat, and unique traits.\nApply observational skills to recognize birds in their local environment.\n\n\n  6.L2U1.13 - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.\n\n\n  \n  \n    Scientist of the Week\n    Dr. J. Drew Lanham\n    Professor, cultural ornithologist, and poet at Clemson University.\n    Advocates for diversity in natural resource conservation.\n    Researches songbird ecology and inspires appreciation for birds.\n  \n\n\n  Projector or interactive whiteboard\n  Slideshow\n  Computers or smart devices with internet access\n  Paper\n  Markers\n  All About Birds website\n  Introducing Birds videos\n  Tucson Audubon Society Live Cams\n  Tucson Audubon Meet Your Birds\n  Resource for what birds eat\n\nVocabulary: Ornithology, Habitat, Adaptation, Biotic/Abiotic\n\n  \n    What are some common characteristics of birds?\n    How can you tell if something is a bird vs another animal?\n    How do birds' behaviors and habitats help them survive?",
+    "crumbs": [
+      "WISE",
+      "Lesson 2"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson2.html#activities",
+    "href": "lessons/lesson2.html#activities",
+    "title": "Lesson 2: Let’s Talk Birds!",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10–15 min\n  \n  Show a short clip of local Sonoran Desert birds using the Tucson Audubon Society live cams or videos. Ask students: \"Which of these birds have you seen before?\" and \"What do you think these birds eat, and where do they live?\" Share today's objective: learning about the birds that call the Sonoran Desert home.\n\n\n  \n    Activity 2 - Explore\n    10–20 min\n  \n  Project and discuss local bird photos or videos. Groups discuss the question: \"What Makes a Bird Unique in the Desert?\" Encourage students to share personal stories about seeing or hearing these birds in their neighborhoods.\n\n\n  \n    Activity 3 - Explain: True or False Game\n    20–30 min\n  \n  Set up signs for \"True\" and \"False\" in the classroom, or play via an online platform. Focus statements on Sonoran Desert birds. Example statements:\n  \n    \"The Cactus Wren nests inside cacti.\" (True)\n    \"The Vermilion Flycatcher eats mostly seeds.\" (False - flies and insects)\n    \"Gila Woodpeckers make their nests in holes in saguaros.\" (True)\n  \n  After each statement, discuss why it's true or false and have students adjust their lists of bird characteristics.\n\n\n  \n    Activity 4 - Extend: Meet Your Sonoran Desert Bird\n    20–30 min\n  \n  Assign each group one bird: Cactus Wren, Gambel's Quail, Gila Woodpecker, or Vermilion Flycatcher. Groups use online resources like Tucson Audubon or All About Birds to research habitat, behavior, and adaptations for desert survival. Groups write their bird's information on regular paper, including:\n  \n    Name of the bird\n    Habitat description\n    The difference between male and female birds of this species\n    A cool fact\n    A drawing or diagram of their bird\n  \n  Groups present their findings and imitate or describe their bird's behavior or sound.\n\n\n  \n    Activity 5 - Evaluate: Outdoor / Virtual Bird Walk\n    10–15 min\n  \n  Take students outside to spot Sonoran Desert birds or signs of their presence such as nests or sounds. Groups record what they see on regular paper, answering: \"Which Sonoran Desert birds did we see or hear?\", \"What were they doing?\", and \"How are these birds adapted to desert life?\" Conclude with a brief class discussion: \"What surprised you about Sonoran Desert birds today?\" Encourage students to notice birds in their neighborhoods and reflect on their role in the ecosystem.",
+    "crumbs": [
+      "WISE",
+      "Lesson 2"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson4.html",
+    "href": "lessons/lesson4.html",
+    "title": "Lesson 4: Introduction to Data Cleaning",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    6.L2U1.13",
+    "crumbs": [
+      "WISE",
+      "Lesson 4"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson4.html#before-you-start-setting-up-zooniverse",
+    "href": "lessons/lesson4.html#before-you-start-setting-up-zooniverse",
+    "title": "Lesson 4: Introduction to Data Cleaning",
+    "section": "Before You Start: Setting Up Zooniverse",
+    "text": "Before You Start: Setting Up Zooniverse\nIf you’re replicating this lesson with your own data, here’s how the project was built:\n\nCreate a project in Zooniverse’s Project Builder and fill in the project details (name, description, and so on).\nBuild a workflow with two connected questions. The first task asks “Is there a bird in this photo?” to mark occurrence. If a classifier answers yes, they’re shown a second task: a checklist of the common bird species found at the site, plus an “unknown bird” option.\nOnce all the photos from your wildlife cameras are ready, upload them as a subject set and link it to the workflow.\nOnce volunteers have finished classifying, request a data export from Zooniverse. The CSV it generates is the dataset used in Lessons 5 through 7 to calculate diversity, build charts, and create posters.\n\nSee the project from Spring ’25: Bird Diversity, Spring ’25 at Watershed Management Group.",
+    "crumbs": [
+      "WISE",
+      "Lesson 4"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson4.html#learning-objectives",
+    "href": "lessons/lesson4.html#learning-objectives",
+    "title": "Lesson 4: Introduction to Data Cleaning",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nDiscuss why data science is important and how it applies to their everyday lives.\nPractice data cleaning by identifying and sorting bird images on Zooniverse.\nUse AllAboutBirds.org to identify bird species and learn about color morphs and variations.\n\n\n  6.L2U1.13 - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.\n  HS.L4U1.27 - Obtain, evaluate, and communicate evidence that describes how changes in the frequency of inherited traits in a population can lead to biological diversity.\n\n\n  \n  \n    Scientist of the Week\n    Dr. Meaghan Emery-Wetherell\n    Vertebrate paleontologist who specializes in data analysis.\n    Assistant Professor at the University of Arizona School of Information.\n    Teaches English as a Second Language, Outdoor School, Geology, Biology, Statistics, Science Communication, and Environmental Science.\n    Resides in Washington state.\n  \n\n\n  Computers or tablets with internet access\n  Zooniverse project page\n  All About Birds website\n  Printed bird ID reference guides (optional, especially helpful for younger students)\n  Slideshow\n\nVocabulary: Data Science, Citizen Science, Biodiversity, Color morphs\n\n  \n    Why is data science important in studying birds and the environment?\n    How does citizen science help real scientists collect and analyze data?\n    How can birds look different due to age, gender, or other factors?",
+    "crumbs": [
+      "WISE",
+      "Lesson 4"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson4.html#activities",
+    "href": "lessons/lesson4.html#activities",
+    "title": "Lesson 4: Introduction to Data Cleaning",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10 min\n  \n  Introduce data science by asking students: \"What is data? Where do we use data in everyday life?\" and \"Why do scientists need data to study birds?\" Visit Our World in Data and allow students to guide the conversation about different data insights. Then explain the long-term project: over the next few lessons, students will:\n  \n    Clean and classify bird data using Zooniverse.\n    Use Excel to calculate bird diversity.\n    Create graphs to visualize their findings.\n    Make posters to communicate results.\n  \n  Ask students: \"Why is it important to communicate scientific findings to others?\"\n\n\n  \n    Activity 2 - Explore\n    15–30 min\n  \n  Introduce Zooniverse by showing students how scientists use it to analyze images. Explain that students will help by sorting through real bird images from wildlife cameras at their school. Discuss how birds may look different due to age, sex, and seasonal variations, so using AllAboutBirds.org or searching for many different images of a bird species is helpful. Students access the Zooniverse page and review images. For each image they will identify a bird, or select:\n  \n    \"No bird here\"\n    \"Unknown bird\"\n    \"Species not listed\"\n  \n  If a bird is present, students attempt to identify it using AllAboutBirds.org.\n\n\n  \n    Activity 3 - Explain\n    10–20 min\n  \n  Facilitate a discussion: \"Did you use All About Birds to help with identification? If not, what did you use?\" Play the video: Pick Your Passion with Citizen Science\n\n\n  \n    Activity 4 - Extend\n    5–10 min\n  \n  Students discuss in small groups:\n  \n    \"What was easy or difficult about identifying birds?\"\n    \"What strategies helped in sorting images?\"\n    \"How can we use this data?\"\n  \n\n\n  \n    Activity 5 - Evaluate\n    5–10 min\n  \n  Facilitate a class discussion:\n  \n    \"What did you learn about data science today?\"\n    \"What surprised you about bird identification?\"\n    \"Why is data science important for studying the environment?\"\n  \n  Exit ticket activity: each student writes down (or states) one thing they learned and one question they still have.",
+    "crumbs": [
+      "WISE",
+      "Lesson 4"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson6.html",
+    "href": "lessons/lesson6.html",
+    "title": "Lesson 6: Introduction to Data Visualization with Excel",
+    "section": "",
+    "text": "Grade Level\n    4–12\n  \n  \n    Lesson Length\n    50 minutes\n  \n  \n    AZ Standard\n    6.L2U1.13",
+    "crumbs": [
+      "WISE",
+      "Lesson 6"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson6.html#learning-objectives",
+    "href": "lessons/lesson6.html#learning-objectives",
+    "title": "Lesson 6: Introduction to Data Visualization with Excel",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students will be able to:\n\nUse Excel or Google Sheets to create bar and pie charts from bird diversity data.\nDownload, save, and submit visualizations.\nReflect on the purpose of visualizing biodiversity data.\n\n\n  6.L2U1.13 - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.\n\n\n  \n  \n    Scientist of the Week\n    Dr. Loni Philip Tabb\n    Uses math and data to learn about people's health.\n    Looks at maps to find patterns about illness.\n    Helps communities find out if they have clean air and safe places to live.\n    Teaches students how data can help people and save lives.\n  \n\n\n  Laptops with Excel or Google Sheets\n  Excel dataset from Lesson 5\n  Slideshow\n\nVocabulary: Data visualization, Pie chart, Bar graph\n\n  \n    Why do scientists create charts and graphs?\n    What can bar or pie charts tell us about biodiversity?\n    How can data visuals help us share what we've learned?",
+    "crumbs": [
+      "WISE",
+      "Lesson 6"
+    ]
+  },
+  {
+    "objectID": "lessons/lesson6.html#activities",
+    "href": "lessons/lesson6.html#activities",
+    "title": "Lesson 6: Introduction to Data Visualization with Excel",
+    "section": "Activities",
+    "text": "Activities\n\n  \n    Activity 1 - Engage / Introduction\n    10–15 min\n  \n  Along with the example data visualizations in the slides, ask students: \"What story does this chart tell?\" and \"How is this easier to understand than a table or spreadsheet?\"\n\n\n  \n    Activity 2 - Explore\n    20–30 min\n  \n  Demonstrate how to:\n  \n    Input data\n    Create bar and pie charts\n    Edit titles, labels, and colors\n    Export and download the chart as an image\n  \n  In groups or pairs, students follow along.\n\n\n  \n    Activity 3 - Explain\n    10–15 min\n  \n  Students compare their charts with another group. Facilitate a class discussion: \"What makes a chart easy to understand? What could we improve?\"\n\n\n  \n    Activity 4 - Extend\n    10–15 min\n  \n  Students upload or email their chart images to their teacher. Discuss what submission method will work best. Discuss how these charts will be printed and used in next week's posters.\n\n\n  \n    Activity 5 - Evaluate: Think-Pair-Share\n    5–10 min\n  \n  Think: students individually consider:\n  \n    What did this graph help you understand about bird diversity?\n    Why is it important to use graphs in science?\n  \n  Pair: turn to a partner and share your thoughts.\n  Share: select 2-3 volunteers to share with the class. Prompt: \"If someone had never seen this data before and did not know about our experiment, what would the graph help them understand right away?\"",
+    "crumbs": [
+      "WISE",
+      "Lesson 6"
+    ]
+  }
+]

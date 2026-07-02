@@ -1,0 +1,114 @@
+---
+title: "Lesson 7: Creating Student Posters"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">HS.L4U1.27</span>
+  </div>
+</div>
+```
+
+![](/images/posters.png){fig-align="center" width="1391"}
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Synthesize data and observations into a research poster.
+2.  Design visual and written content to communicate their findings.
+3.  Prepare and finalize posters for sharing or presentation.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">HS.L4U1.27</span> - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/johnson.jpg" class="scientist-photo" alt="Dr. Michael Kotutwa Johnson">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Dr. Michael Kotutwa Johnson</p>
+    <p>Tribe: Hopi. Works at the University of Arizona.</p>
+    <p>Hopi farmer and scientist.</p>
+    <p>Studies how people can grow food in dry places, like the desert.</p>
+    <p>Uses traditional Hopi farming methods that don't need much water.</p>
+    <p>Teaches how Native knowledge protects the land.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Printed student bar and pie charts from Lesson 6</div>
+  <div class="material-item">Printed bird pictures</div>
+  <div class="material-item">Poster paper</div>
+  <div class="material-item">Markers, glue sticks, scissors, colored paper, and other poster-making supplies</div>
+  <div class="material-item"><a href="https://docs.google.com/document/d/161xX8XZMOB5J9yG18MyhoDvCbD_sgHpXhIJEjE-Rb9U/preview" target="_blank" rel="noopener">Poster Checklist handout</a></div>
+</div>
+```
+
+**Vocabulary:** Scientific poster, Claim-Evidence-Reasoning, Scientific observation
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>What are the most important things you learned from our experiment?</li>
+    <li>How can we use pictures and words to tell a clear story?</li>
+    <li>What could you tell your friends and family about birds and biodiversity?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Introduction</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Explain that students will be making posters to communicate what they've learned from the experiment. Show a sample student research poster. Hand out the Poster Checklist to each group.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Poster Creation</span>
+    <span class="activity-time">35–45 min</span>
+  </div>
+  <p>In teams, students will build their posters using the following components:</p>
+  <ul>
+    <li><strong>Title</strong> - create a clear, creative title.</li>
+    <li><strong>Graph</strong> - tape or paste the graph made in Lesson 6.</li>
+    <li><strong>Claim-Evidence-Reasoning (CER) Statement</strong>
+      <ul>
+        <li>Claim: What trend or pattern does your graph show?</li>
+        <li>Evidence: Reference your graph and data.</li>
+        <li>Reasoning: Explain why this is important - what it tells us about birds and biodiversity.</li>
+      </ul>
+    </li>
+    <li><strong>Supporting Details</strong>
+      <ul>
+        <li>Include facts or findings from your work.</li>
+        <li>Add a drawing or printed photo of one of the birds you studied.</li>
+        <li>Use color, diagrams, and creativity to make the poster visually engaging.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+```

@@ -1,0 +1,72 @@
+project:
+  type: website
+  output-dir: docs
+
+execute:
+  freeze: auto
+
+website:
+  title: "Teaching Data Science Through Biodiversity"
+  search: false
+  favicon: images/favicon.svg
+
+  navbar:
+    title: "Bio/Diversity Project"
+    title-href: "https://biodiversityproject.arizona.edu/educator-resources/ecological-data-science-outreach"
+    right:
+      - text: "WISE"
+        href: "https://wise.arizona.edu"
+      - text: "|"
+      - text: "University of Arizona"
+        href: "https://www.arizona.edu"
+
+  sidebar:
+    logo: images/bird-circle.png
+    background: "#FAF6EE"
+    align: center
+    style: docked
+    collapse-level: 3
+    contents:
+      - text: "Home"
+        href: index.qmd
+      - text: "About the Program"
+        href: about.qmd
+      - text: "Curriculum Overview"
+        href: lessons/index.qmd
+      - text: "Lesson 1"
+        href: lessons/lesson1.qmd
+      - text: "Lesson 2"
+        href: lessons/lesson2.qmd
+      - text: "Lesson 3"
+        href: lessons/lesson3.qmd
+      - text: "Lesson 4"
+        href: lessons/lesson4.qmd
+      - text: "Lesson 5"
+        href: lessons/lesson5.qmd
+      - text: "Lesson 6"
+        href: lessons/lesson6.qmd
+      - text: "Lesson 7"
+        href: lessons/lesson7.qmd
+
+  page-footer:
+    background: "#1C3340"
+    foreground: "#F5EDD6"
+    left:
+      - text: "Bio/Diversity Project Website"
+        href: "https://biodiversityproject.arizona.edu/"
+    right:
+      - text: "View source"
+        href: "https://github.com/BiodiversityDataScienceCorp"
+
+format:
+  html:
+    theme:
+      - styles.scss
+    mainfont: "DM Sans"
+    toc: false
+    page-layout: full
+    include-in-header:
+      text: |
+        <script src="/scripts/pdf-button.js" defer></script>
+
+editor: visual

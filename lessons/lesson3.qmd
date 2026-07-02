@@ -1,0 +1,139 @@
+---
+title: "Lesson 3: Introduction to Bird Identification"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">HS.L4U1.27</span>
+  </div>
+</div>
+```
+
+```{=html}
+<p class="source-credit"><span class="source-label">Adapted from</span><a href="https://www.birds.cornell.edu/k12/youth-action-for-birds-resources" target="_blank" rel="noopener">Lesson 4: Introduction to Bird ID</a> (Cornell Lab of Ornithology)</p>
+```
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Describe three key clues to identify birds: size, shape, and plumage patterns.
+2.  Identify and compare at least two bird species using observation skills and bird identification tools.
+3.  Demonstrate how to use bird ID tools like the Merlin Bird ID app or field guides.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">HS.L4U1.27</span> - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/mcnew.jpeg" class="scientist-photo" alt="Dr. Sabrina McNew">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Dr. Sabrina McNew</p>
+    <p>Assistant Professor at the University of Arizona's Department of Ecology and Evolutionary Biology.</p>
+    <p>Researches how environmental factors shape animal behavior and physiology, focusing on birds and their adaptation to environmental stress.</p>
+    <p>Combines fieldwork and laboratory techniques to uncover mechanisms driving ecological and evolutionary processes.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Model of birds/nests (optional)</div>
+  <div class="material-item">Projector or computer with internet access</div>
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/10fUTIw9-Ue2HuZYDU1OsvsVVlD1zsnclFVKrFzS16E8/preview" target="_blank" rel="noopener">Slideshow</a></div>
+  <div class="material-item">Printed or digital bird images</div>
+  <div class="material-item"><a href="https://docs.google.com/document/d/1BC9qfDbb-pqpQQ_O3HItKdODeHhD0j7bnZpi6jB4K3s/preview" target="_blank" rel="noopener">Tucson Bird Cards</a></div>
+  <div class="material-item">Paper and colored pencils or markers</div>
+  <div class="material-item"><a href="https://www.youtube.com/watch?v=yZ7ZE5y5mbY" target="_blank" rel="noopener">Video option (Gila Woodpecker and Cactus Wren)</a></div>
+</div>
+```
+
+**Vocabulary:** Plumage, Field marks
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>What makes a bird unique compared to other animals?</li>
+    <li>How can we use size, shape, and plumage to identify birds?</li>
+    <li>How do tools like bird guides or apps help scientists study birds?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10–15 min</span>
+  </div>
+  <p>Begin by showing photos or videos of common Tucson birds. Ask students: "Which of these birds have you seen before?" and "What features do you notice about these birds?" Share today's goal: "We are learning how to identify birds using size, shape, and plumage!"</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore: Compare Tucson Birds</span>
+    <span class="activity-time">20–30 min</span>
+  </div>
+  <p>Begin with a brief explanation of size, shape, and plumage, and what these things tell us about a bird. Demonstrate how to identify a bird using AllAboutBirds.org with the class. Divide students into small groups or pairs and give each group an image of a local bird species. Groups identify the following clues:</p>
+  <ul>
+    <li>Size: Is the bird small, medium, or large?</li>
+    <li>Shape: What is the body shape, tail length, and beak type?</li>
+    <li>Plumage: What colors or patterns do you see?</li>
+  </ul>
+  <p>Groups create a sketch of their bird, labeling size, shape, and plumage. Students then use AllAboutBirds.org to try to identify their bird's shape. For an extra challenge, have them try to identify the species.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain</span>
+    <span class="activity-time">15–20 min</span>
+  </div>
+  <p>Groups present their bird sketches to the class, explaining key features (size, shape, and plumage) and whether they were able to identify their bird. Optionally, demonstrate how to use the Merlin Bird ID app to identify birds based on clues like size, color, and habitat, and walk students through an example.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend: Outdoor / Virtual Bird Walk</span>
+    <span class="activity-time">15 min</span>
+  </div>
+  <p>Take students outside or near a window to observe birds in the area. If this is not an option, use videos and let students watch as many times as they need. Students record one bird they see, noting its size, shape, and plumage, and a sketch if desired. If few birds are found outside, discuss possible reasons why:</p>
+  <ul>
+    <li>What time of day are birds most active?</li>
+    <li>Do birds avoid certain places?</li>
+    <li>Do birds have what they would need to survive here?</li>
+  </ul>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Students share their bird observations or sketches with the class. Ask: did other students who chose the same bird notice the same things? Encourage students to practice identifying birds at home or in their neighborhoods using the Merlin Bird ID app or other field guides.</p>
+</div>
+```

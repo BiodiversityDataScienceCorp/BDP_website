@@ -1,0 +1,73 @@
+---
+title: "Curriculum Overview"
+subtitle: "Spring 2025 Data Science Outreach"
+---
+
+This seven-lesson curriculum introduces students in grades 4-12 to ecological data science through Sonoran Desert biodiversity.
+
+The first three lessons build background knowledge about local species, habitats, and pollinators.
+
+Lessons 4 through 7 apply data science skills to real wildlife camera data: students clean and classify images, calculate a diversity index, build visualizations, and present findings on a research poster.
+
+We designed this curriculum to address a gap in data literacy education in public schools. By applying data skills to local biodiversity, students engage with something real and relevant to their own environment, while also learning about pressing issues like biodiversity loss and what drives it. Each lesson features a Scientist of the Week profile highlighting researchers whose careers and identities go against the stereotypical image of a scientist.
+
+This site highlights the Spring 2025 semester.
+
+## Learning Goals
+
+By the end of this curriculum, students will be able to:
+
+1.  Identify and describe Sonoran Desert species and their ecological relationships.
+2.  Clean and classify field data using Zooniverse.
+3.  Calculate Shannon's Diversity Index using Excel or Google Sheets.
+4.  Create data visualizations to communicate biodiversity findings.
+5.  Present scientific findings using a Claim-Evidence-Reasoning framework.
+
+## Lessons
+
+```{=html}
+<div class="lesson-card-grid">
+  <a class="lesson-card" href="lesson1.qmd">
+    <span class="card-number">Lesson 01</span>
+    <p class="card-title">Introduction to Sonoran Desert Pollinators</p>
+    <p class="card-desc">Students investigate flower-pollinator relationships, analyze observation data, and build evidence-based scientific explanations about why pollinators prefer certain flowers.</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson2.qmd">
+    <span class="card-number">Lesson 02</span>
+    <p class="card-title">Let's Talk Birds</p>
+    <p class="card-desc">Students explore bird diversity in the Sonoran Desert, connecting behavior, habitat, and adaptations to survival. Includes a bird walk (outdoor or virtual).</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson3.qmd">
+    <span class="card-number">Lesson 03</span>
+    <p class="card-title">Introduction to Bird Identification</p>
+    <p class="card-desc">Students learn to identify birds using size, shape, and plumage and practice with the Merlin app and AllAboutBirds.org.</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson4.qmd">
+    <span class="card-number">Lesson 04</span>
+    <p class="card-title">Wildlife Cameras and Data Cleaning</p>
+    <p class="card-desc">Students sort and classify real trail camera images from a Tucson field site using Zooniverse. Introduces citizen science and the data cleaning process.</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson5.qmd">
+    <span class="card-number">Lesson 05</span>
+    <p class="card-title">Calculating Diversity in Excel</p>
+    <p class="card-desc">Students use Excel to calculate Shannon's Diversity Index, first with a candy analogy and then with real bird observation data.</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson6.qmd">
+    <span class="card-number">Lesson 06</span>
+    <p class="card-title">Data Visualization</p>
+    <p class="card-desc">Students create bar and pie charts from their biodiversity data in Excel and learn to interpret what the graphs show.</p>
+    <p class="card-time">50 min</p>
+  </a>
+  <a class="lesson-card" href="lesson7.qmd">
+    <span class="card-number">Lesson 07</span>
+    <p class="card-title">Creating Student Posters</p>
+    <p class="card-desc">Students synthesize their data, visualizations, and analysis into a research poster using the Claim-Evidence-Reasoning framework.</p>
+    <p class="card-time">50 min</p>
+  </a>
+</div>
+```

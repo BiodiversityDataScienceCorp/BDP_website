@@ -1,0 +1,159 @@
+---
+title: "Lesson 4: Introduction to Data Cleaning"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">6.L2U1.13</span>
+  </div>
+</div>
+```
+
+## Before You Start: Setting Up Zooniverse
+
+If you're replicating this lesson with your own data, here's how the project was built:
+
+1.  Create a project in Zooniverse's [Project Builder](https://www.zooniverse.org/lab) and fill in the project details (name, description, and so on).
+2.  Build a workflow with two connected questions. The first task asks "Is there a bird in this photo?" to mark occurrence. If a classifier answers yes, they're shown a second task: a checklist of the common bird species found at the site, plus an "unknown bird" option.
+3.  Once all the photos from your wildlife cameras are ready, upload them as a subject set and link it to the workflow.
+4.  Once volunteers have finished classifying, request a data export from Zooniverse. The CSV it generates is the dataset used in Lessons 5 through 7 to calculate diversity, build charts, and create posters.
+
+See the project from Spring '25: [Bird Diversity, Spring '25 at Watershed Management Group](https://www.zooniverse.org/projects/lilymcmullen/bird-diversity-spring-25-at-watershed-management-group/classify/workflow/28227).
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Discuss why data science is important and how it applies to their everyday lives.
+2.  Practice data cleaning by identifying and sorting bird images on Zooniverse.
+3.  Use AllAboutBirds.org to identify bird species and learn about color morphs and variations.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">6.L2U1.13</span> - Develop and use models to demonstrate the interdependence of organisms and their environment including biotic and abiotic factors.</p>
+  <p><span class="standard-code">HS.L4U1.27</span> - Obtain, evaluate, and communicate evidence that describes how changes in the frequency of inherited traits in a population can lead to biological diversity.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/emery-wetherell.jpg" class="scientist-photo" alt="Dr. Meaghan Emery-Wetherell">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Dr. Meaghan Emery-Wetherell</p>
+    <p>Vertebrate paleontologist who specializes in data analysis.</p>
+    <p>Assistant Professor at the University of Arizona School of Information.</p>
+    <p>Teaches English as a Second Language, Outdoor School, Geology, Biology, Statistics, Science Communication, and Environmental Science.</p>
+    <p>Resides in Washington state.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item">Computers or tablets with internet access</div>
+  <div class="material-item"><a href="https://tinyurl.com/birdhunt" target="_blank" rel="noopener">Zooniverse project page</a></div>
+  <div class="material-item"><a href="https://www.allaboutbirds.org" target="_blank" rel="noopener">All About Birds website</a></div>
+  <div class="material-item">Printed bird ID reference guides (optional, especially helpful for younger students)</div>
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/1yLCPgycTun77LPWaHh_GPTDL9XKML0-S1Oz1BwgIs0Y/preview" target="_blank" rel="noopener">Slideshow</a></div>
+</div>
+```
+
+**Vocabulary:** Data Science, Citizen Science, Biodiversity, Color morphs
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>Why is data science important in studying birds and the environment?</li>
+    <li>How does citizen science help real scientists collect and analyze data?</li>
+    <li>How can birds look different due to age, gender, or other factors?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10 min</span>
+  </div>
+  <p>Introduce data science by asking students: "What is data? Where do we use data in everyday life?" and "Why do scientists need data to study birds?" Visit <a href="https://ourworldindata.org/" target="_blank" rel="noopener">Our World in Data</a> and allow students to guide the conversation about different data insights. Then explain the long-term project: over the next few lessons, students will:</p>
+  <ul>
+    <li>Clean and classify bird data using Zooniverse.</li>
+    <li>Use Excel to calculate bird diversity.</li>
+    <li>Create graphs to visualize their findings.</li>
+    <li>Make posters to communicate results.</li>
+  </ul>
+  <p>Ask students: "Why is it important to communicate scientific findings to others?"</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore</span>
+    <span class="activity-time">15–30 min</span>
+  </div>
+  <p>Introduce Zooniverse by showing students how scientists use it to analyze images. Explain that students will help by sorting through real bird images from wildlife cameras at their school. Discuss how birds may look different due to age, sex, and seasonal variations, so using AllAboutBirds.org or searching for many different images of a bird species is helpful. Students access the Zooniverse page and review images. For each image they will identify a bird, or select:</p>
+  <ul>
+    <li>"No bird here"</li>
+    <li>"Unknown bird"</li>
+    <li>"Species not listed"</li>
+  </ul>
+  <p>If a bird is present, students attempt to identify it using AllAboutBirds.org.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain</span>
+    <span class="activity-time">10–20 min</span>
+  </div>
+  <p>Facilitate a discussion: "Did you use All About Birds to help with identification? If not, what did you use?" Play the video: <a href="https://youtu.be/5ijSk-QWwjw?feature=shared" target="_blank" rel="noopener">Pick Your Passion with Citizen Science</a></p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Students discuss in small groups:</p>
+  <ul>
+    <li>"What was easy or difficult about identifying birds?"</li>
+    <li>"What strategies helped in sorting images?"</li>
+    <li>"How can we use this data?"</li>
+  </ul>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Facilitate a class discussion:</p>
+  <ul>
+    <li>"What did you learn about data science today?"</li>
+    <li>"What surprised you about bird identification?"</li>
+    <li>"Why is data science important for studying the environment?"</li>
+  </ul>
+  <p>Exit ticket activity: each student writes down (or states) one thing they learned and one question they still have.</p>
+</div>
+```

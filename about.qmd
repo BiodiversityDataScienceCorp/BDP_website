@@ -1,0 +1,89 @@
+---
+title: "About the Program"
+---
+
+## The Bio/Diversity Project
+
+The Bio/Diversity Project is housed within the Women in Science and Engineering Program (WISE) at the University of Arizona. Its mission is to connect K-12 students in the Tucson community with science education focused on the biodiversity of the Sonoran Desert. The program trains UA undergraduates as science educators and places them in partner classrooms throughout the year. Interns gain teaching experience while students get access to science mentorship and curriculum.
+
+### The Data Science Track
+
+::: {style="overflow:auto; margin:1rem 0;"}
+![Interns Lily McMullen and Grace Magrisso teaching about butterfly life cycles.](images/class.png){style="float:right; width:42%; margin:0 0 1rem 1.5rem; border-radius:8px;"}
+
+The data science track launched in August 2023. It is supported by a 2-year NSF-funded collaborative research grant: "Building Capacity in Data Science through Biodiversity, Conservation, and General Education." led by PI Dr. Katy Prudic and coordinated by Dr. Ellen Bledsoe and Elena Greenberg. The grant funds training and mentorship for outreach interns and pairs them with local teachers to facilitate data science curriculum through the lens of biodiversity conservation.
+
+Ecological topics across semesters have included Sonoran Desert food webs and energy transfer, desert adaptations, insects, agricultural biodiversity, invasive species, conservation, bird species identification, and calculating biodiversity. Alongside the science content, students build data literacy, data visualization and interpretation, problem solving, and computer skills through hands-on activities. The program also gives K-12 students direct access to college students who act as their science mentors.
+:::
+
+::: {style="overflow:auto; margin:1rem 0;"}
+![UA interns Lily McMullen and Grace Magrisso lesson planning with partner teachers Gabriella Contreras and Andrea Espinoza in Tucson.](images/team.jpg){style="float:left; width:35%; margin:0 1.5rem 1rem 0; border-radius:8px;"}
+
+The goal is to give students an entry point into applied data science. Students collect and analyze biodiversity data, learning skills like data cleaning, species identification, manipulating spreadsheets, and scientific communication to investigate a research question. 
+
+Additionally, UA undergraduate interns participate in a weekly training seminar alongside their classroom teaching covering lesson planning, culturally responsive pedagogy, classroom management, conservation, Sonoran Desert ecology, and data science methods, with guest speakers from across the university and the Tucson scientific community.
+:::
+
+## Spring 2025: Wildlife Cameras in the Classroom
+
+In Spring 2025, the program deployed four Bushnell trail cameras at three Tucson sites near hummingbird feeders to capture bird activity: Watershed Management Group, Catalina High School, and Douglas Elementary School. Cameras were installed in early February 2025 and collected images over two weeks.
+
+::: {style="overflow:auto; margin:1rem 0;"}
+![UA interns Lily McMullen, Grace Magrisso, and Audrey Manning posing with a newly installed wildlife camera.](images/cam.png){style="float:right; width:35%; margin:0 0 1rem 1.5rem; border-radius:8px;"}
+
+Real field science came with challenges. In Spring 2025, construction at Catalina High School kept birds away almost entirely from the cameras there, and an issue at Douglas Elementary made another camera's footage unusable. 
+
+However, the successful camera at Watershed Management Group captured 535 bird observations across more than 18 species! 
+
+We used the failed sites as teaching moments. Location and disturbance matter in wildlife monitoring, null results carry meaning, and good science requires adaptability.
+
+Students worked with real data to practice species identification, data cleaning and organization in Excel, Shannon's Diversity Index, data visualization, and scientific communication. The hardest part of replicating this project is sourcing wildlife cameras. Once you have them, lessons 4 through 7 walk through exactly how we did it, from setting up Zooniverse and cleaning camera data to calculating diversity and building a research poster.
+:::
+
+```{=html}
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0.75rem; margin:1rem 0;">
+  <figure style="margin:0;">
+    <img src="images/setup.png" alt="Installing a wildlife camera" style="width:100%; border-radius:8px; display:block;">
+    <figcaption style="font-size:0.78rem; color:#1E3A48; font-style:italic; text-align:center; margin-top:0.3rem;">Interns Lily McMullen, Grace Magrisso, and Catherine Broski setting up cameras.</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <img src="images/setup2.png" alt="Wildlife camera setup" style="width:100%; border-radius:8px; display:block;">
+    <figcaption style="font-size:0.78rem; color:#1E3A48; font-style:italic; text-align:center; margin-top:0.3rem;">Interns Lily McMullen, Grace Magrisso, and Catherine Broski setting up cameras.</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <img src="images/bird-square.png" alt="Gila woodpecker" style="width:100%; border-radius:8px; display:block;">
+    <figcaption style="font-size:0.78rem; color:#1E3A48; font-style:italic; text-align:center; margin-top:0.3rem;">Gila woodpecker at Watershed Management Group.</figcaption>
+  </figure>
+</div>
+```
+
+## Using This Curriculum
+
+These lessons are designed to be replicable. Lesson 4 includes a guide to setting up your own Zooniverse project with locally collected camera data, so you can run the full curriculum with images from your own field site. All materials are freely available on this site.
+
+This curriculum was developed by Lily McMullen with support from Dr. Katy Prudic, Dr. Ellen Bledsoe, Elena Greenberg, and the UA intern cohort who delivered the lessons. Partner teachers at Tucson-area schools made this work possible.
+
+## Thank you to our generous donors and supporters!
+
+```{=html}
+<div style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; justify-content:center; margin:1.5rem 0;">
+  <a href="https://wise.arizona.edu" target="_blank" style="border-bottom:none;">
+    <img src="images/wise-logo.png" alt="Women in Science and Engineering" style="height:55px; width:auto; object-fit:contain;">
+  </a>
+  <a href="https://sirow.arizona.edu" target="_blank" style="border-bottom:none;">
+    <img src="images/sirow-logo.png" alt="Southwest Institute for Research on Women" style="height:55px; width:auto; object-fit:contain;">
+  </a>
+  <a href="https://sustainability.arizona.edu/campus-sustainability-fund" target="_blank" style="border-bottom:none;">
+    <img src="images/sustainability-logo.svg" alt="Campus Sustainability Fund" style="height:55px; width:auto; object-fit:contain;">
+  </a>
+  <a href="https://environment.arizona.edu/arizona-institute-resilience" target="_blank" style="border-bottom:none;">
+    <img src="images/air-logo.png" alt="Arizona Institute for Resilience" style="height:55px; width:auto; object-fit:contain;">
+  </a>
+  <a href="https://friendsofsaguaro.org" target="_blank" style="border-bottom:none;">
+    <img src="images/friends-logo.png" alt="Friends of Saguaro National Park" style="height:150px; width:auto; object-fit:contain;">
+  </a>
+  <a href="https://www.nps.gov/sagu" target="_blank" style="border-bottom:none;">
+    <img src="images/nps-logo.png" alt="National Park Service" style="height:150px; width:auto; object-fit:contain;">
+  </a>
+</div>
+```

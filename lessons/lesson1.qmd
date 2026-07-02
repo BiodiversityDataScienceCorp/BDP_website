@@ -1,0 +1,128 @@
+---
+title: "Lesson 1: Introduction to Sonoran Desert Pollinators"
+subtitle: "Spring 2025 · Data Science Outreach Program"
+---
+
+```{=html}
+<div class="lesson-meta">
+  <div class="meta-card">
+    <span class="meta-label">Grade Level</span>
+    <span class="meta-value">4–12</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">Lesson Length</span>
+    <span class="meta-value">50 minutes</span>
+  </div>
+  <div class="meta-card">
+    <span class="meta-label">AZ Standard</span>
+    <span class="meta-value">HS.L4U1.27</span>
+  </div>
+</div>
+```
+
+```{=html}
+<p class="source-credit"><span class="source-label">Adapted from</span><a href="https://www.calacademy.org/educators/lesson-plans/flowers-seeking-pollinators" target="_blank" rel="noopener">Flowers Seeking Pollinators</a> (California Academy of Sciences), <a href="https://gardens.si.edu/learn/for-educators/pollination-investigation/" target="_blank" rel="noopener">Pollination Investigation Field Journal</a> (Smithsonian Gardens), and <a href="https://www.howtosmile.org/resource/design-flower" target="_blank" rel="noopener">Design a Flower</a> (Howtosmile)</p>
+```
+
+## Learning Objectives
+
+By the end of this lesson, students will be able to:
+
+1.  Identify three Sonoran Desert pollinators and describe the specific flower traits that attract each one.
+2.  Analyze pollinator observation data to determine which flowers are most visited by their assigned pollinator and explain why.
+3.  Construct a scientific explanation using evidence to describe how pollinators contribute to the survival of Sonoran Desert plants.
+
+```{=html}
+<div class="standards-box">
+  <p><span class="standard-code">HS.L4U1.27</span> - Obtain, evaluate, and communicate evidence that describes how changes in frequency of inherited traits in a population can lead to biological diversity.</p>
+</div>
+```
+
+```{=html}
+<div class="scientist-callout">
+  <img src="images/scientists/bowser.png" class="scientist-photo" alt="Gillian Bowser">
+  <div>
+    <span class="scientist-label">Scientist of the Week</span>
+    <p class="scientist-name">Gillian Bowser</p>
+    <p>Focuses on pollinators like bees and butterflies.</p>
+    <p>Travels globally to connect people and nature.</p>
+    <p>Promotes diversity in science.</p>
+    <p>Combines science with policy to protect species.</p>
+    <p>Inspires everyone to care for the environment.</p>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="materials-grid">
+  <div class="material-item"><a href="https://docs.google.com/presentation/d/1VLXY7PSijp6cnMmChNdKLNFoxNRMVrdhfBAVlgmXd2Y/preview" target="_blank" rel="noopener">Google Slides slideshow</a></div>
+  <div class="material-item"><a href="https://drive.google.com/file/d/19IK8g9f7IzossEB2bK0VE4igBqIgxQBc/preview" target="_blank" rel="noopener">Sonoran desert-adapted data sheet (one per team of 2-4)</a></div>
+  <div class="material-item"><a href="https://www.calacademy.org/sites/default/files/assets/docs/pdf/297_pollinatorprofiles_updated.pdf" target="_blank" rel="noopener">Printed pollinator profile cards (one per team of 2-4)</a></div>
+  <div class="material-item"><a href="https://www.calacademy.org/sites/default/files/assets/docs/pdf/297_pollinatorexplanations_updated.pdf" target="_blank" rel="noopener">Printed constructing explanations worksheet (one per team of 2-4)</a></div>
+  <div class="material-item">Paper and markers or colored pencils (one set per team of 2-4)</div>
+</div>
+```
+
+**Vocabulary:** Biodiversity, Data science, Pollinators, Pollination
+
+```{=html}
+<div class="guiding-questions">
+  <ul>
+    <li>What traits do you think your pollinator looks for in a flower?</li>
+    <li>How does your pollinator help the plant survive?</li>
+    <li>Why are pollinators important in the Sonoran Desert?</li>
+  </ul>
+</div>
+```
+
+## Activities
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 1 - Engage / Introduction</span>
+    <span class="activity-time">10–20 min</span>
+  </div>
+  <p>Show the list and/or photos of Sonoran Desert pollinators from the slideshow. Ask students: "What pollinators have you seen before?" and "What do you think they do for plants?" Facilitate a brief discussion and introduce the day's objectives.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 2 - Explore</span>
+    <span class="activity-time">15–30 min</span>
+  </div>
+  <p>Teams work through the Pollinator Profiles worksheet to learn about specific pollinators. Discuss flower traits and their role in attracting pollinators using the Flowers Seeking Pollinators Data Sheet. Teams then predict which flowers attract which pollinators.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 3 - Explain</span>
+    <span class="activity-time">10–20 min</span>
+  </div>
+  <p>Teams use the Constructing Explanations worksheet to identify three flower traits and provide evidence supporting their pollinator's preferences. Lead a class discussion to clarify why specific traits matter for certain pollinators.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block bonus">
+  <div class="activity-header">
+    <span class="activity-title">Activity 4 - Extend</span>
+    <span class="activity-time">15–30 min</span>
+  </div>
+  <p>Present pollinator information from the slideshow. Each team chooses a pollinator (internet searches are fine) and designs a flower or plant that would attract it using paper and markers or colored pencils. The design must include at least three traits - such as color, shape, or scent - that match their pollinator's preferences. Teams write one sentence explaining why their flower would attract their pollinator based on the traits they included.</p>
+</div>
+```
+
+```{=html}
+<div class="activity-block">
+  <div class="activity-header">
+    <span class="activity-title">Activity 5 - Evaluate</span>
+    <span class="activity-time">5–10 min</span>
+  </div>
+  <p>Teams present their flower designs to the class. Facilitate a discussion comparing different pollinators and flowers. Close with a reflection question: "What surprised you most about pollinators today?"</p>
+</div>
+```
